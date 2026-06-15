@@ -122,3 +122,6 @@ Based on the Figma Design System.
 | Positive | `#42eb05` |
 | Negative | `#ff4141` |
 | Font | JetBrains Mono |
+
+## Live Demo
+- Netlify: [Netlify Deployment](https://foreign-exchange-checker.netlify.app/history)
